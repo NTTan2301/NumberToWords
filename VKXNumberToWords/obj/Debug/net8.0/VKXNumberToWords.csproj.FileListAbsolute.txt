@@ -1,0 +1,11 @@
+D:\Work\Code\BE\VKXNumberToWords\VKXNumberToWords\bin\Debug\net8.0\VKXNumberToWords.deps.json
+D:\Work\Code\BE\VKXNumberToWords\VKXNumberToWords\bin\Debug\net8.0\VKXNumberToWords.dll
+D:\Work\Code\BE\VKXNumberToWords\VKXNumberToWords\bin\Debug\net8.0\VKXNumberToWords.pdb
+D:\Work\Code\BE\VKXNumberToWords\VKXNumberToWords\obj\Debug\net8.0\VKXNumberToWords.GeneratedMSBuildEditorConfig.editorconfig
+D:\Work\Code\BE\VKXNumberToWords\VKXNumberToWords\obj\Debug\net8.0\VKXNumberToWords.AssemblyInfoInputs.cache
+D:\Work\Code\BE\VKXNumberToWords\VKXNumberToWords\obj\Debug\net8.0\VKXNumberToWords.AssemblyInfo.cs
+D:\Work\Code\BE\VKXNumberToWords\VKXNumberToWords\obj\Debug\net8.0\VKXNumberToWords.csproj.CoreCompileInputs.cache
+D:\Work\Code\BE\VKXNumberToWords\VKXNumberToWords\obj\Debug\net8.0\VKXNumberToWords.dll
+D:\Work\Code\BE\VKXNumberToWords\VKXNumberToWords\obj\Debug\net8.0\refint\VKXNumberToWords.dll
+D:\Work\Code\BE\VKXNumberToWords\VKXNumberToWords\obj\Debug\net8.0\VKXNumberToWords.pdb
+D:\Work\Code\BE\VKXNumberToWords\VKXNumberToWords\obj\Debug\net8.0\ref\VKXNumberToWords.dll
